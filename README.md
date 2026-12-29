@@ -1,5 +1,8 @@
 # LXLineMemo
 
+**0.2.1**  In the offline page, press **Alt + /** to find a button or field. Enter moves focus without activating it. Esc returns to your work. Keyboard focus is easier to see and the page respects reduced motion.
+
+
 Draft review notes for lines outside a pull request diff.
 
 [**Download LXLineMemo.html**](https://github.com/xytlx/LXLineMemo/releases/latest/download/LXLineMemo.html) · [All downloads](https://github.com/xytlx/LXLineMemo/releases/latest) · [Chinese guide](README.zh-CN.md)
